@@ -42,7 +42,7 @@ Die Farben der Zustände können manuell in den Einstellungen verändert werden.
 
 ## Einstellungen
 
-Um, die Einstellungen zu **öffnen**, muss auf das **Zahnrand** in der oberen rechten Ecke **getippt** werden.
+Um, die [Einstellungen](Einstellungen) zu **öffnen**, muss auf das **Zahnrand** in der oberen rechten Ecke **getippt** werden.
 <img src="https://user-images.githubusercontent.com/34373974/160169525-e1e356bd-9085-4bb5-ae7f-5a9e6a0f0c20.png" width="350" align="right">
 
 ## Der Wochenkalender
@@ -78,4 +78,5 @@ Dabei gibt es folgende Typen:
 | Persönlich | Einträge, die selber von dem Nutzer auf IServ erstellt wurden               | Keine Autorisierung erforderlich |
 -------------------------------------------------------------------------------------------------------------------------------
 
-
+# Einstellungen
+[Einstellungen](Einstellungen)
