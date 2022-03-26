@@ -1,10 +1,18 @@
 # Haupteinstellungen
 
 ## Das Profil System
+Das Profilsystem bietet Nutzern die Möglichkeit, **mehrere** Stundenpläne im Auge zu behalten, z. B. um den Stundenplan eines Freundes anzusehen. \
+Jedes Profil ist durch seine **Klasse** und seine **Kurse** definiert. \
+Standardmäßig ist nur ein Profil vorhanden, jedoch kann ein **Neues**, mit dem Drücken des runden **Plus Knopfes** erstellt werden. \
+Um das Profil aktuelle Profil zu **wechseln**, muss nur der Name des Profils in dem  **Dropdown Menü** angewählt werden. \
+Um ein Profil zu **entfernen**, muss das Profil **angewählt** sein, welches man entfernen will und der runde **Minus Knopf** muss gedrückt werden. Profile können so lange entfernt werden, bis nur noch **eins** vorhanden ist, da die App nicht ohne Profile funktionieren kann.
+
+Es ist jedoch anzumerken, dass die **Schulmanager** Integration **nicht** richtig mit dem Profil System **funktioniert**, da die Daten aus dem Schulmanager schon teilweise personalisiert sind und somit für jedes Profil ein anders IServ Passwort vorhanden sein müsste. Wenn man also den Vertretungsplan von einem Freund einsehen will, müsste man auch das IServ Passwort von diesem wissen, was ein Sicherheitsrisiko wäre.
 
 ### Einstellung der Klasse
-Eine Klasse besteht aus der Klassenstufe (1-11, Q1, Q2) und einer Kennzeichnung, damit jeder Klasse einen anderen Namen hat (z. B. a, b, c, ...)
-Die Klassenstufe wird dabei in einem Dropdown Menü eingestellt und die Kennzeichnung muss dahinter in einem Textfeld angegeben werden.
+Eine Klasse besteht aus der Klassenstufe (1-11, Q1, Q2) und einer Kennzeichnung. \
+Die Klassenstufe wird dabei in einem Dropdown Menü eingestellt und die Kennzeichnung muss dahinter in einem Textfeld angegeben werden. Ein Beispiel dafür wäre z. B. die Klassenstufe 11 und eine Kennzeichnung von a, also die Klasse 11a. \
+Bei der **Kennzeichnung** muss auf die richtige **Schreibweise** geachtet werden, da die App die Klasse sonst nicht findet, in diesem Fall wird ein leerer Stundenplan angezeigt.
 
 ### Einstellung der Kurse
 Die **Eingabe** der **eigenen Kurse** ist zwar optional, sie **sollte aber trotzdem **gesehen**, da die App sonst den Stundenplan nicht personalisieren kann und deswegen vielleicht einige Stunden **nicht** anzeigt. \
