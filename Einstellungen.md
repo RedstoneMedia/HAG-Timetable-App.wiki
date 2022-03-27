@@ -1,11 +1,14 @@
 # Haupteinstellungen
 
 ## Das Profil System
+<img src="https://user-images.githubusercontent.com/34373974/160284958-1b222c9e-7297-497e-9b71-2c1dbe290afe.jpg" width="250" align="right">
 Das Profilsystem bietet Nutzern die Möglichkeit, **mehrere** Stundenpläne im Auge zu behalten, z. B. um den Stundenplan eines Freundes anzusehen. \
 Jedes Profil ist durch seine **Klasse** und seine **Kurse** definiert. \
 Standardmäßig ist nur ein Profil vorhanden, jedoch kann ein **Neues**, mit dem Drücken des runden **Plus Knopfes** erstellt werden. \
 Um das Profil aktuelle Profil zu **wechseln**, muss nur der Name des Profils in dem  **Dropdown Menü** angewählt werden. \
 Um ein Profil zu **entfernen**, muss das Profil **angewählt** sein, welches man entfernen will und der runde **Minus Knopf** muss gedrückt werden. Profile können so lange entfernt werden, bis nur noch **eins** vorhanden ist, da die App nicht ohne Profile funktionieren kann.
+
+
 
 Es ist jedoch anzumerken, dass die **Schulmanager** Integration **nicht** richtig mit dem Profil System **funktioniert**, da die Daten aus dem Schulmanager schon teilweise personalisiert sind und somit für jedes Profil ein anders IServ Passwort vorhanden sein müsste. Wenn man also den Vertretungsplan von einem Freund einsehen will, müsste man auch das IServ Passwort von diesem wissen, was ein Sicherheitsrisiko wäre.
 
