@@ -24,6 +24,7 @@ Eine Klasse besteht aus der Klassenstufe (1-11, Q1, Q2) und einer Kennzeichnung.
 Die Klassenstufe wird dabei in einem Dropdown Menü eingestellt und die Kennzeichnung muss dahinter in einem Textfeld angegeben werden. \
 Ein Beispiel dafür wäre z. B. die Klassenstufe 11 und eine Kennzeichnung von a, also die Klasse 11a. \
 Bei der **Kennzeichnung** muss auf die richtige **Schreibweise** geachtet werden, da die App die Klasse sonst nicht findet, in diesem Fall wird ein leerer Stundenplan angezeigt.
+
 <img src="https://user-images.githubusercontent.com/34373974/160285223-a094146e-2fda-420b-8f01-dde14ed4914e.jpg" width="250" align="center">
 
 Im fall der Klassenstufen **Q1** und **Q2**, gibt es keine Kennzeichnung, da es in diesen Stufen keine Klassen gibt, sondern nur Kurse:
