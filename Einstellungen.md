@@ -80,12 +80,17 @@ Dabei ist zu achten, dass der kopierte Link **nicht** aus Versehen an Dritte **w
 
 <img src="https://user-images.githubusercontent.com/34373974/160286238-4e260c99-d935-4df8-aa3a-62d5e9a4e4d8.png" width="300" align="center">
 
+Die Daten, aus den angegebenen Quellen, werden im [Wochenkalender](Überblick#der-wochenkalender) angezeigt.
+
 ## IServ Login Optionen
 Hier kann das IServ Passwort und die IServ E-Mail des Nutzers angegeben werden, diese wird in einem sicheren Plattform-Speicher, **lokal** gespeichert. Diese Daten bleiben auf dem Handy des Nutzers und werden **nur** an IServ zur Authentifizierung weitergegeben.
 
 <img src="https://user-images.githubusercontent.com/34373974/160286702-e8f190e4-6f6d-4928-a040-9e02bde480e1.jpg" width="250" align="center">
 
-Nachdem die Logindaten eingeben wurden, erscheint ein Knopf, um die Logindaten wieder zu löschen:
+Nach der Eingabe der Logindaten, muss auf **Speichern** gedrückt werden. Wenn die Logindaten korrekt sind, **schließt** sich die Seite, wenn **nicht**, werden die falschen Textfelder mit einem **roten Rahmen** markiert. \
+Um diese Einstellungsseite zu **verlassen**, **ohne** ein Passwort zu setzen, muss die Smartphone eigene **Zurück-Taste** betätigt werden.
+
+Nachdem die Logindaten gespeichert wurden, erscheint ein Knopf, um die Logindaten wieder zu löschen:
 
 <img src="https://user-images.githubusercontent.com/34373974/160286810-60288208-9dac-4249-b37a-52d031376cb9.jpg" width="150" align="right">
 
