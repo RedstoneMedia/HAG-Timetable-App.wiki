@@ -19,7 +19,7 @@ Auch hier sind genau dieselben Optionen, wie in den [Farbschemata Einstellungen]
 <img src="https://user-images.githubusercontent.com/34373974/160612246-aec81165-597b-4ae6-9755-3f505140aa79.png" width="250" align="center">
 
 ## Kurse Eingabe Methoden
-<img src="https://user-images.githubusercontent.com/34373974/160612411-b6d560f3-2602-4b8b-abed-72e2511e1141.png" width="250" align="right">
+<img src="https://user-images.githubusercontent.com/34373974/160612411-b6d560f3-2602-4b8b-abed-72e2511e1141.png" width="230" align="right">
 
 Die App bietet zwei Methoden, um die teilweise große Menge an Kursen, die ein Nutzer haben kann, in die App zu importieren:
 
