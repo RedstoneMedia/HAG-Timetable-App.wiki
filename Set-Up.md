@@ -13,10 +13,14 @@ Die Eingabe der Klasse, verläuft genau so, wie in den [Einstellungen der Klasse
 
 <img src="https://user-images.githubusercontent.com/34373974/160613346-fc57b646-f13b-473e-80cd-3ab79f2156b7.png" width="150" align="center">
 
+Auch hier muss also im Dropdown Menü, die Klassenstufe und in dem Textfeld darunter die Klassen Kennzeichnung (z. B. a, b, c etc.) eingeben werden.
+
 ## Wählen eines Farbschemas
 Auch hier sind genau dieselben Optionen, wie in den [Farbschemata Einstellungen](Einstellungen#farbschemata-einstellungen) vorhanden, nur mit einem anderen Design, wo anstatt eines Dropdown Menüs, Knöpfe zur Auswahl der Farbschemata genutzt werden:
 
 <img src="https://user-images.githubusercontent.com/34373974/160612246-aec81165-597b-4ae6-9755-3f505140aa79.png" width="250" align="center">
+
+Das Standardfarbschema ist dabei das "Dark" Theme.
 
 ## Kurse Eingabe Methoden
 <img src="https://user-images.githubusercontent.com/34373974/160612411-b6d560f3-2602-4b8b-abed-72e2511e1141.png" width="230" align="right">
