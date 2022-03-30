@@ -28,7 +28,11 @@ Das Standardfarbschema ist dabei das "Dark" Theme.
 Die App bietet zwei Methoden, um die teilweise große Menge an Kursen, die ein Nutzer haben kann, in die App zu importieren:
 
 ### Automatisch
-Damit die automatische Eingabe von Kursen funktioniert, **muss** ein **ausgedruckter Stundenplan** von der Schule vorliegen. Dieser kann **fotografiert** werden und füllt die Liste der Kurse automatisch. \
+Damit die automatische Eingabe von Kursen funktioniert, **muss** ein **ausgedruckter Stundenplan** von der Schule vorliegen:
+
+<img src="https://user-images.githubusercontent.com/34373974/160856133-ce260747-7bd5-4a9d-9263-2d086e48b9bf.jpg" width="300" align="center">
+
+Dieser kann **fotografiert** werden und füllt die Liste der Kurse automatisch. \
 Dabei können jedoch **manchmal Fehler** entstehen, weswegen es sich Lohnt die eingescannten Kurse kurz zu **überprüfen**.
 
 Diese Option ist **nicht immer praktisch**, da man nicht immer seinen Stundenplan zur Hand hat, hat man ihn jedoch zu Hand, ist diese Methode deutlich **schneller**, als die Kurse manuell einzugeben.
